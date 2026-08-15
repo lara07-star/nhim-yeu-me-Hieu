@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Nhím gửi mẹ iu</title>
+    <style>
+        body {
+            background: #dc4477;
+            text-align: center;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+        }
+        h1 {
+            color: #fff;
+            margin-top: 15%;
+            animation: pulse 8s infinite;
+        }
+        h2, h3, p {
+            color: #fff;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            animation: floatUp 2s forwards;
+        }
+        @keyframes floatUp {
+            0% { transform: translateY(0); opacity: 1; }
+            100% { transform: translateY(-100px); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <h1>nhím yêu mẹ rất nhiều 💖</h1>
+    <h2>mẹ đã rất thành công trong việc nuôi dạy con🌸 con tự hào khi được làm con mẹ</h2>
+    <h3>hãy luôn tự tin vào bản thân mình và yêu bản thân thật nhiều mẹ nhé!</h3>
+    <p>cảm ơn mẹ vì tất cả🌿 con yêu mẹ 💖</p>
+
+    <!-- Nhạc nền -->
+    <audio autoplay loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Trình duyệt không hỗ trợ phát nhạc.
+    </audio>
+
+    <!-- Trái tim bay khi click -->
+    <script>
+        document.body.addEventListener("click", function(e) {
+            let heart = document.createElement("div");
+            heart.innerHTML = "💖";
+            heart.className = "heart";
+            heart.style.left = e.pageX + "px";
+            heart.style.top = e.pageY + "px";
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 2000);
+        });
+    </script>
+</body>
+</html>
